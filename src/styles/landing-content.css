@@ -1749,3 +1749,6 @@
   }
 
 }
+.cp-lp-auto {
+  display: none !important;
+}
