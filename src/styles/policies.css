@@ -1,0 +1,364 @@
+/* ======================================
+   POLICY HERO
+====================================== */
+
+.cp-policy-v2 {
+  background: #f6f8f6;
+  color: #253a30;
+}
+
+.cp-policy-hero {
+  padding: 48px 0;
+  background: #eaf2eb;
+  border-bottom: 1px solid #dce7de;
+}
+
+.cp-policy-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+
+  color: #52665c;
+  font-size: 14px;
+}
+
+.cp-policy-breadcrumb a {
+  color: #15543e;
+  text-decoration: none;
+}
+
+.cp-policy-breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.cp-policy-hero h1 {
+  margin: 22px 0 12px;
+  color: #15543e;
+  font-size: clamp(30px, 4vw, 48px);
+  line-height: 1.2;
+}
+
+.cp-policy-date {
+  color: #64776b;
+  font-size: 14px;
+}
+
+/* ======================================
+   PAGE LAYOUT
+====================================== */
+
+.cp-policy-layout {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  align-items: start;
+  gap: 32px;
+
+  padding: 45px 0 80px;
+}
+
+/* ======================================
+   SIDEBAR
+====================================== */
+
+.cp-policy-sidebar {
+  position: sticky;
+  top: 115px;
+
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #dce7de;
+  border-radius: 12px;
+}
+
+.cp-policy-sidebar h2 {
+  margin: 0 0 20px;
+  color: #15543e;
+  font-size: 20px;
+}
+
+.cp-policy-sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cp-policy-sidebar a {
+  display: block;
+  padding: 13px 14px;
+
+  border-radius: 7px;
+  color: #405b4b;
+  font-size: 14px;
+  line-height: 1.6;
+  text-decoration: none;
+
+  transition: background 200ms ease;
+}
+
+.cp-policy-sidebar a:hover {
+  background: #eef5ef;
+}
+
+.cp-policy-sidebar a.is-active {
+  background: #15543e;
+  color: #fff;
+  font-weight: 600;
+}
+
+/* ======================================
+   ARTICLE CONTENT
+====================================== */
+
+.cp-policy-content {
+  min-width: 0;
+  padding: clamp(24px, 4vw, 48px);
+
+  background: #fff;
+  border: 1px solid #dce7de;
+  border-radius: 14px;
+}
+
+.cp-policy-content > h2 {
+  margin: 32px 0 14px;
+
+  color: #15543e;
+  font-size: 22px;
+  font-weight: 650;
+  line-height: 1.5;
+}
+
+.cp-policy-content > h2:first-child {
+  margin-top: 0;
+}
+
+.cp-policy-content p {
+  color: #40564a;
+  font-size: 16px;
+  line-height: 1.9;
+  margin: 0 0 16px;
+  overflow-wrap: anywhere;
+}
+
+/* ======================================
+   CONTACT CTA
+====================================== */
+
+.cp-policy-help {
+  margin-top: 40px;
+  padding: 28px;
+
+  background: #15543e;
+  color: #fff;
+  border-radius: 12px;
+}
+
+.cp-policy-help h2 {
+  color: #fff;
+  font-size: 23px;
+  margin: 0 0 12px;
+}
+
+.cp-policy-help p {
+  color: #d7eadb;
+  margin-bottom: 20px;
+}
+
+.cp-policy-help a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  min-height: 45px;
+  padding: 12px 17px;
+  margin: 0 10px 10px 0;
+
+  background: #fff;
+  color: #15543e;
+
+  border-radius: 7px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.cp-policy-help a:hover {
+  background: #dfeddb;
+}
+
+/* ======================================
+   ADMIN POLICIES
+====================================== */
+
+.cp-policy-admin {
+  display: grid;
+
+  grid-template-columns:
+    240px minmax(0, 1fr);
+
+  align-items: start;
+  gap: 24px;
+}
+
+.cp-policy-admin-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  padding: 12px;
+  border: 1px solid #dce7de;
+  background: #fff;
+  border-radius: 12px;
+}
+
+.cp-policy-admin-nav button {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+
+  width: 100%;
+  padding: 14px;
+
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #365044;
+
+  text-align: left;
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.cp-policy-admin-nav button small {
+  display: block;
+  margin-top: 5px;
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+.cp-policy-admin-nav button:hover {
+  background: #edf4ee;
+}
+
+.cp-policy-admin-nav button.is-active {
+  background: #15543e;
+  color: #fff;
+}
+
+.cp-policy-admin-editor {
+  min-width: 0;
+  background: #fff;
+
+  padding: clamp(18px, 3vw, 30px);
+
+  border: 1px solid #dce7de;
+  border-radius: 12px;
+}
+
+.cp-policy-admin-editor .settings-field {
+  margin-bottom: 20px;
+}
+
+.cp-policy-admin-editor input:not(
+  [type="checkbox"]
+),
+.cp-policy-admin-editor textarea {
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.cp-policy-admin-editor textarea {
+  min-height: 350px;
+  resize: vertical;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.cp-policy-publish {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin: 20px 0;
+
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cp-policy-publish input {
+  width: 18px;
+  height: 18px;
+  accent-color: #15543e;
+}
+
+.cp-policy-admin-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+/* ======================================
+   RESPONSIVE
+====================================== */
+
+@media (max-width: 950px) {
+  .cp-policy-admin {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .cp-policy-hero {
+    padding: 32px 0;
+  }
+
+  .cp-policy-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 24px 0 50px;
+  }
+
+  .cp-policy-sidebar {
+    position: static;
+    padding: 16px;
+  }
+
+  .cp-policy-sidebar nav {
+    gap: 4px;
+  }
+
+  .cp-policy-content {
+    padding: 22px;
+  }
+
+  .cp-policy-content > h2 {
+    font-size: 20px;
+  }
+
+  .cp-policy-content p {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .cp-policy-help {
+    padding: 22px;
+  }
+
+  .cp-policy-help a {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+.cp-policy-v2 :focus-visible,
+.cp-policy-admin :focus-visible {
+  outline: 2px solid #268657;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cp-policy-sidebar a {
+    transition: none;
+  }
+}

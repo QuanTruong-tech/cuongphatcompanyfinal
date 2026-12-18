@@ -1,0 +1,653 @@
+/* =========================================
+   CƯỜNG PHÁT - COMPANY ABOUT PAGE
+========================================= */
+
+.cp-company-about {
+  --cp-green: #15543e;
+  --cp-dark: #103c2d;
+  --cp-accent: #218653;
+  --cp-soft: #f1f5f1;
+  --cp-text: #43564b;
+
+  color: var(--cp-text);
+  background: #ffffff;
+}
+
+.cp-company-about,
+.cp-company-about * {
+  box-sizing: border-box;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.cp-company-hero {
+  position: relative;
+  isolation: isolate;
+
+  display: flex;
+  align-items: center;
+
+  min-height: 550px;
+  overflow: hidden;
+
+  background: var(--cp-dark);
+  color: white;
+}
+
+.cp-company-hero-image {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  z-index: -2;
+}
+
+.cp-company-hero-overlay {
+  position: absolute;
+  inset: 0;
+
+  z-index: -1;
+
+  background: linear-gradient(
+    90deg,
+    rgba(10, 43, 31, 0.96) 0%,
+    rgba(10, 43, 31, 0.82) 45%,
+    rgba(10, 43, 31, 0.25) 100%
+  );
+}
+
+.cp-company-hero-content {
+  padding-block: 80px;
+}
+
+.cp-company-breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 12px;
+  margin-bottom: 36px;
+
+  font-size: 14px;
+  color: #dce9df;
+}
+
+.cp-company-breadcrumb a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.cp-company-breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.cp-company-hero h1 {
+  max-width: 800px;
+
+  margin: 18px 0 24px;
+
+  font-size: clamp(36px, 4.5vw, 66px);
+  line-height: 1.15;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+
+  color: white;
+}
+
+.cp-company-hero p {
+  max-width: 600px;
+
+  margin-bottom: 30px;
+
+  color: #e1ece5;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.cp-company-hero-note {
+  position: absolute;
+  right: 20px;
+  bottom: 15px;
+
+  padding: 5px 10px;
+  border-radius: 4px;
+
+  background: rgba(0, 0, 0, 0.45);
+  color: white;
+
+  font-size: 11px;
+}
+
+/* =========================================
+   TIÊU ĐỀ VÀ KHOẢNG CÁCH
+========================================= */
+
+.cp-company-section {
+  padding-block: clamp(48px, 6vw, 100px);
+}
+
+.cp-company-soft {
+  background: var(--cp-soft);
+}
+
+.cp-company-eyebrow {
+  display: inline-block;
+
+  color: var(--cp-accent);
+
+  font-size: 12px;
+  font-weight: 700;
+
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.cp-company-hero .cp-company-eyebrow {
+  color: #c9e5ac;
+}
+
+.cp-company-about h2 {
+  margin: 16px 0 24px;
+
+  color: var(--cp-green);
+
+  font-size: clamp(28px, 3.3vw, 46px);
+  line-height: 1.2;
+  font-weight: 600;
+
+  letter-spacing: -0.025em;
+}
+
+.cp-company-heading {
+  max-width: 780px;
+
+  margin: 0 auto 44px;
+
+  text-align: center;
+}
+
+.cp-company-heading p {
+  margin: 0;
+
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+/* =========================================
+   GIỚI THIỆU CÔNG TY
+========================================= */
+
+.cp-company-intro {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1fr);
+
+  align-items: center;
+
+  gap: clamp(30px, 5vw, 80px);
+}
+
+.cp-company-intro-visual {
+  position: relative;
+  margin: 0;
+}
+
+.cp-company-intro-visual img {
+  display: block;
+
+  width: 100%;
+  aspect-ratio: 5 / 4;
+
+  object-fit: cover;
+
+  border-radius: 12px;
+}
+
+.cp-company-intro-visual figcaption {
+  color: #66776d;
+
+  margin-top: 10px;
+
+  font-size: 12px;
+}
+
+.cp-company-intro-copy p {
+  margin-bottom: 18px;
+
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.cp-company-intro-copy .cp-company-button {
+  margin-top: 12px;
+}
+
+/* =========================================
+   THỐNG KÊ DOANH NGHIỆP
+========================================= */
+
+.cp-company-stats {
+  background: var(--cp-green);
+  color: white;
+
+  padding-block: 36px;
+}
+
+.cp-company-stats-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.cp-company-stats-grid > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 8px;
+  padding: 8px;
+
+  text-align: center;
+
+  border-right: 1px solid
+    rgba(255, 255, 255, 0.23);
+}
+
+.cp-company-stats-grid > div:last-child {
+  border-right: none;
+}
+
+.cp-company-stats strong {
+  color: white;
+
+  font-size: clamp(24px, 3.5vw, 44px);
+  line-height: 1.2;
+}
+
+.cp-company-stats span {
+  color: #dbe8df;
+  font-size: 14px;
+}
+
+/* =========================================
+   TẦM NHÌN - SỨ MỆNH
+========================================= */
+
+.cp-company-mission-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 24px;
+}
+
+.cp-company-mission-card {
+  padding: clamp(24px, 4vw, 48px);
+
+  background: white;
+
+  border: 1px solid #dce6dd;
+  border-radius: 12px;
+
+  border-top: 4px solid var(--cp-accent);
+}
+
+.cp-company-mission-card h3 {
+  margin: 24px 0 16px;
+
+  color: var(--cp-green);
+
+  font-size: 30px;
+}
+
+.cp-company-mission-card p {
+  margin: 0;
+
+  line-height: 1.9;
+  font-size: 16px;
+}
+
+/* =========================================
+   GIÁ TRỊ CỐT LÕI
+========================================= */
+
+.cp-company-values-grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 20px;
+}
+
+.cp-company-icon {
+  display: grid;
+  place-items: center;
+
+  width: 58px;
+  height: 58px;
+
+  background: #e9f3e9;
+  color: var(--cp-accent);
+
+  border-radius: 50%;
+}
+
+.cp-company-value-card {
+  padding: 28px;
+
+  background: #ffffff;
+
+  border: 1px solid #dfe7e0;
+  border-radius: 10px;
+
+  transition:
+    transform 250ms ease,
+    border-color 250ms ease,
+    box-shadow 250ms ease;
+}
+
+.cp-company-value-card h3 {
+  margin: 24px 0 12px;
+
+  color: var(--cp-green);
+  font-size: 21px;
+}
+
+.cp-company-value-card p {
+  margin: 0;
+
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+@media (hover: hover) {
+  .cp-company-value-card:hover {
+    transform: translateY(-5px);
+
+    border-color: #8eb99a;
+
+    box-shadow:
+      0 12px 30px rgba(16, 60, 45, 0.08);
+  }
+}
+
+/* =========================================
+   ĐỊNH HƯỚNG PHÁT TRIỂN
+========================================= */
+
+.cp-company-direction {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 28px;
+}
+
+.cp-company-direction > div {
+  padding: 26px 0 10px;
+
+  border-top: 2px solid var(--cp-accent);
+}
+
+.cp-company-direction h3 {
+  margin-bottom: 14px;
+
+  color: var(--cp-green);
+  font-size: 20px;
+}
+
+.cp-company-direction p {
+  margin: 0;
+
+  line-height: 1.8;
+}
+
+/* =========================================
+   NÚT HÀNH ĐỘNG
+========================================= */
+
+.cp-company-button {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 16px;
+
+  min-height: 52px;
+
+  padding: 14px 24px;
+
+  background: var(--cp-green);
+  color: white;
+
+  border-radius: 6px;
+
+  text-decoration: none;
+
+  font-size: 14px;
+  font-weight: 650;
+
+  transition: background-color 200ms ease;
+}
+
+.cp-company-button:hover {
+  background: var(--cp-accent);
+  color: white;
+}
+
+.cp-company-button-light {
+  background: #ffffff;
+  color: var(--cp-green);
+}
+
+.cp-company-button-light:hover {
+  background: #e4f2e3;
+  color: var(--cp-dark);
+}
+
+.cp-company-about a:focus-visible {
+  outline: 3px solid #88bd87;
+  outline-offset: 4px;
+}
+
+/* =========================================
+   LIÊN HỆ CUỐI TRANG
+========================================= */
+
+.cp-company-contact {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr) auto;
+
+  align-items: center;
+
+  gap: 32px;
+
+  padding: clamp(30px, 5vw, 70px);
+
+  border-radius: 12px;
+
+  background: linear-gradient(
+    125deg,
+    #103c2d,
+    #206547
+  );
+
+  color: white;
+}
+
+.cp-company-contact h2 {
+  color: white;
+
+  max-width: 750px;
+  margin-top: 0;
+}
+
+.cp-company-contact p {
+  max-width: 650px;
+
+  margin-bottom: 0;
+
+  color: #dce9df;
+  line-height: 1.8;
+}
+
+.cp-company-contact-actions {
+  display: flex;
+  flex-direction: column;
+
+  gap: 18px;
+}
+
+.cp-company-hotline {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 10px;
+
+  min-height: 44px;
+
+  color: #ffffff;
+
+  font-size: 18px;
+  font-weight: 600;
+
+  text-decoration: none;
+}
+
+.cp-company-hotline:hover {
+  text-decoration: underline;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+  .cp-company-values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cp-company-intro {
+    gap: 32px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+  .cp-company-hero {
+    min-height: 440px;
+  }
+
+  .cp-company-hero-content {
+    padding-block: 50px 65px;
+  }
+
+  .cp-company-hero-overlay {
+    background: rgba(10, 43, 31, 0.79);
+  }
+
+  .cp-company-hero h1 {
+    font-size: clamp(32px, 8vw, 42px);
+
+    line-height: 1.2;
+  }
+
+  .cp-company-hero p {
+    font-size: 15px;
+  }
+
+  .cp-company-breadcrumb {
+    margin-bottom: 26px;
+    font-size: 12px;
+  }
+
+  .cp-company-intro,
+  .cp-company-mission-grid,
+  .cp-company-direction,
+  .cp-company-contact {
+    grid-template-columns: 1fr;
+  }
+
+  .cp-company-intro-visual img {
+    aspect-ratio: 4 / 3;
+  }
+
+  .cp-company-intro-copy p {
+    font-size: 15px;
+  }
+
+  .cp-company-heading {
+    margin-bottom: 28px;
+  }
+
+  .cp-company-values-grid {
+    gap: 12px;
+  }
+
+  .cp-company-value-card {
+    padding: 20px 16px;
+  }
+
+  .cp-company-value-card h3 {
+    font-size: 18px;
+  }
+
+  .cp-company-value-card p {
+    font-size: 14px;
+  }
+
+  .cp-company-stats {
+    padding-block: 22px;
+  }
+
+  .cp-company-stats strong {
+    font-size: 23px;
+  }
+
+  .cp-company-stats span {
+    font-size: 11px;
+  }
+
+  .cp-company-stats-grid {
+    gap: 0;
+  }
+
+  .cp-company-contact-actions {
+    width: 100%;
+  }
+}
+
+@media (max-width: 359px) {
+  .cp-company-values-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Hỗ trợ người dùng hạn chế chuyển động */
+
+@media (prefers-reduced-motion: reduce) {
+  .cp-company-value-card,
+  .cp-company-button {
+    transition: none;
+  }
+
+  .cp-company-value-card:hover {
+    transform: none;
+  }
+}

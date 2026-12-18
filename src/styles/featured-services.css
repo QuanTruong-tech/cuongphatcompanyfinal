@@ -1,0 +1,627 @@
+
+/* ==========================================
+   CUONG PHAT - FEATURED SERVICES V2
+========================================== */
+
+.cp-fs-section {
+  --fs-primary: #123c2d;
+  --fs-secondary: #286049;
+  --fs-text: #18382b;
+  --fs-muted: #64748b;
+  --fs-border: #dfe7e1;
+  --fs-background: #f2f5f3;
+
+  padding: 96px 0;
+  background: var(--fs-background);
+}
+
+.cp-fs-section *,
+.cp-fs-section *::before,
+.cp-fs-section *::after {
+  box-sizing: border-box;
+}
+
+.cp-fs-container {
+  width: min(1440px, calc(100% - 64px));
+  margin-inline: auto;
+}
+
+/* ==========================================
+   SECTION HEADING
+========================================== */
+
+.cp-fs-heading {
+  max-width: 760px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+.cp-fs-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  color: var(--fs-secondary);
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  line-height: 1.6;
+}
+
+.cp-fs-eyebrow > span {
+  width: 24px;
+  height: 1px;
+  background: var(--fs-secondary);
+}
+
+.cp-fs-heading h2 {
+  margin: 18px 0;
+
+  color: var(--fs-primary);
+
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+}
+
+.cp-fs-heading h2 strong {
+  color: var(--fs-secondary);
+}
+
+.cp-fs-heading p {
+  margin: 0;
+
+  color: var(--fs-muted);
+
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   SERVICE GRID
+========================================== */
+
+.cp-fs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 28px;
+}
+
+/* ==========================================
+   SERVICE CARD
+========================================== */
+
+.cp-fs-card {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+
+  background: #ffffff;
+
+  border: 1px solid var(--fs-border);
+  border-radius: 12px;
+  overflow: hidden;
+
+  box-shadow: 0 4px 12px rgba(18, 60, 45, 0.035);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.cp-fs-card:hover {
+  transform: translateY(-6px);
+
+  border-color: #adc6b7;
+
+  box-shadow:
+    0 16px 40px rgba(18, 60, 45, 0.12);
+}
+
+/* ==========================================
+   SERVICE IMAGE
+========================================== */
+
+.cp-fs-image {
+  position: relative;
+
+  display: block;
+
+  width: 100%;
+  aspect-ratio: 16 / 10;
+
+  background: #e5ede7;
+  overflow: hidden;
+  text-decoration: none;
+}
+
+.cp-fs-image img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  max-width: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.6s ease;
+}
+
+.cp-fs-card:hover .cp-fs-image img {
+  transform: scale(1.06);
+}
+
+.cp-fs-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 100%;
+
+  color: var(--fs-secondary);
+  background: #e5ede7;
+}
+
+/* SERVICE NUMBER */
+
+.cp-fs-number {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+
+  display: grid;
+  place-items: center;
+
+  width: 42px;
+  height: 42px;
+
+  border-radius: 8px;
+
+  color: #ffffff;
+  background: var(--fs-primary);
+
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* IMAGE ARROW */
+
+.cp-fs-image-arrow {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+
+  display: grid;
+  place-items: center;
+
+  width: 44px;
+  height: 44px;
+
+  background: #ffffff;
+  color: var(--fs-primary);
+
+  border-radius: 50%;
+
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+
+  transition:
+    color 0.25s ease,
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+.cp-fs-card:hover .cp-fs-image-arrow {
+  background: var(--fs-primary);
+  color: #ffffff;
+  transform: rotate(8deg);
+}
+
+/* ==========================================
+   CARD CONTENT
+========================================== */
+
+.cp-fs-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+
+  padding: 26px;
+}
+
+.cp-fs-category {
+  display: block;
+
+  margin-bottom: 12px;
+
+  color: var(--fs-secondary);
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+  line-height: 1.5;
+  text-transform: uppercase;
+
+  overflow-wrap: anywhere;
+}
+
+.cp-fs-title {
+  margin: 0 0 12px;
+
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 1.4;
+
+  overflow-wrap: anywhere;
+}
+
+.cp-fs-title a {
+  color: var(--fs-text);
+  text-decoration: none;
+
+  transition: color 0.2s ease;
+}
+
+.cp-fs-title a:hover {
+  color: var(--fs-secondary);
+}
+
+.cp-fs-description {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+
+  min-height: 76px;
+  margin: 0 0 24px;
+
+  overflow: hidden;
+  overflow-wrap: anywhere;
+
+  color: var(--fs-muted);
+
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   CARD FOOTER
+========================================== */
+
+.cp-fs-card-footer {
+  margin-top: auto;
+  padding-top: 18px;
+
+  border-top: 1px solid #e9eeea;
+}
+
+.cp-fs-detail {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  min-height: 32px;
+
+  color: var(--fs-primary);
+
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.cp-fs-detail svg {
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+
+.cp-fs-detail:hover svg {
+  transform: translateX(5px);
+}
+
+/* ==========================================
+   ACTION BUTTONS
+========================================== */
+
+.cp-fs-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+
+  gap: 18px;
+  margin-top: 48px;
+}
+
+.cp-fs-view-all,
+.cp-fs-contact {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  min-height: 54px;
+  padding: 15px 26px;
+
+  border: 1px solid var(--fs-primary);
+  border-radius: 7px;
+
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration: none;
+  text-align: center;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.cp-fs-view-all {
+  background: var(--fs-primary);
+  color: #ffffff;
+}
+
+.cp-fs-view-all:hover {
+  background: var(--fs-secondary);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.cp-fs-contact {
+  background: transparent;
+  color: var(--fs-primary);
+}
+
+.cp-fs-contact:hover {
+  background: #e1ebe4;
+}
+
+/* ==========================================
+   KEYBOARD ACCESSIBILITY
+========================================== */
+
+.cp-fs-section a:focus-visible,
+.cp-fs-section button:focus-visible {
+  outline: 3px solid #458b65;
+  outline-offset: 4px;
+}
+
+/* ==========================================
+   ERROR AND EMPTY STATE
+========================================== */
+
+.cp-fs-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 14px;
+
+  min-height: 260px;
+  padding: 40px 24px;
+
+  border: 1px dashed var(--fs-border);
+  border-radius: 12px;
+
+  background: #ffffff;
+  color: var(--fs-muted);
+
+  text-align: center;
+}
+
+.cp-fs-state svg {
+  color: var(--fs-secondary);
+}
+
+.cp-fs-state h3 {
+  margin: 0;
+  color: var(--fs-primary);
+}
+
+.cp-fs-state p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.cp-fs-retry {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  min-height: 44px;
+  padding: 10px 20px;
+
+  border: 1px solid var(--fs-border);
+  border-radius: 6px;
+
+  background: #ffffff;
+  color: var(--fs-primary);
+
+  cursor: pointer;
+}
+
+/* ==========================================
+   SKELETON LOADING
+========================================== */
+
+.cp-fs-skeleton {
+  overflow: hidden;
+
+  background: #ffffff;
+
+  border: 1px solid var(--fs-border);
+  border-radius: 12px;
+}
+
+.cp-fs-skeleton-image {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+}
+
+.cp-fs-skeleton-body {
+  padding: 26px;
+}
+
+.cp-fs-skeleton-line {
+  width: 100%;
+  height: 14px;
+  margin-bottom: 16px;
+  border-radius: 4px;
+}
+
+.cp-fs-skeleton-line.short {
+  width: 35%;
+}
+
+.cp-fs-skeleton-line.title {
+  width: 80%;
+  height: 24px;
+}
+
+.cp-fs-skeleton-line.medium {
+  width: 65%;
+}
+
+.cp-fs-skeleton-image,
+.cp-fs-skeleton-line {
+  background: linear-gradient(
+    90deg,
+    #e9eeea 25%,
+    #f5f7f5 50%,
+    #e9eeea 75%
+  );
+
+  background-size: 200% 100%;
+
+  animation: cp-fs-shimmer 1.5s infinite;
+}
+
+@keyframes cp-fs-shimmer {
+  from {
+    background-position: 200% 0;
+  }
+
+  to {
+    background-position: -200% 0;
+  }
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1024px) {
+  .cp-fs-section {
+    padding: 72px 0;
+  }
+
+  .cp-fs-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .cp-fs-container {
+    width: calc(100% - 48px);
+  }
+
+  .cp-fs-body {
+    padding: 22px;
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 600px) {
+  .cp-fs-section {
+    padding: 56px 0;
+  }
+
+  .cp-fs-container {
+    width: calc(100% - 32px);
+  }
+
+  .cp-fs-heading {
+    margin-bottom: 30px;
+  }
+
+  .cp-fs-heading h2 {
+    font-size: 32px;
+    letter-spacing: -0.8px;
+  }
+
+  .cp-fs-heading p {
+    font-size: 14px;
+  }
+
+  .cp-fs-eyebrow {
+    font-size: 10px;
+    letter-spacing: 1px;
+    gap: 8px;
+  }
+
+  .cp-fs-eyebrow > span {
+    width: 14px;
+  }
+
+  .cp-fs-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .cp-fs-body {
+    padding: 20px;
+  }
+
+  .cp-fs-title {
+    font-size: 21px;
+  }
+
+  .cp-fs-description {
+    min-height: 0;
+  }
+
+  .cp-fs-actions {
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 30px;
+  }
+
+  .cp-fs-view-all,
+  .cp-fs-contact {
+    width: 100%;
+  }
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .cp-fs-section *,
+  .cp-fs-section *::before,
+  .cp-fs-section *::after {
+    animation: none;
+    transition: none;
+  }
+
+  .cp-fs-card:hover,
+  .cp-fs-card:hover .cp-fs-image img {
+    transform: none;
+  }
+}

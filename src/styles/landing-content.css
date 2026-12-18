@@ -1,0 +1,1751 @@
+
+/* =====================================
+   CUONG PHAT - LANDING CONTENT
+===================================== */
+
+.cp-lp-section {
+  --lp-green: #15513b;
+  --lp-ink: #173a2e;
+  --lp-muted: #536b5f;
+  --lp-line: #dce6de;
+
+  color: var(--lp-ink);
+  padding: clamp(48px, 6vw, 84px) 0;
+
+}
+
+.cp-lp-section *,
+.cp-lp-lightbox * {
+  box-sizing: border-box;
+}
+
+.cp-lp-section--dark {
+  color: #ffffff;
+  background: linear-gradient(
+    125deg,
+    #10392d,
+    #1b5039
+  );
+}
+
+.cp-lp-section--soft {
+  background: #f0f4ef;
+}
+
+/* =====================================
+   SECTION HEADING
+===================================== */
+
+.cp-lp-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 22px;
+  margin-bottom: 30px;
+}
+
+.cp-lp-heading h1,
+.cp-lp-heading h2,
+.cp-lp-detail h1 {
+  margin: 9px 0 0;
+
+  color: inherit;
+
+  font-size: clamp(29px, 4vw, 46px);
+  line-height: 1.17;
+  letter-spacing: -0.035em;
+}
+
+.cp-lp-eyebrow {
+  display: block;
+
+  color: #327553;
+
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.cp-lp-section--dark .cp-lp-eyebrow {
+  color: #c4e19d;
+}
+
+/* =====================================
+   BUTTON
+===================================== */
+
+.cp-lp-link-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  min-height: 46px;
+  padding: 12px 18px;
+
+  color: #ffffff;
+  background: var(--lp-green, #15513b);
+
+  border: 1px solid transparent;
+  border-radius: 7px;
+
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+
+  text-decoration: none;
+
+  cursor: pointer;
+  flex-shrink: 0;
+
+  transition: background 0.25s ease;
+}
+
+.cp-lp-link-button:hover {
+  background: #226b4d;
+  color: #ffffff;
+}
+
+.cp-lp-section--dark
+.cp-lp-heading
+.cp-lp-link-button {
+  color: #ffffff;
+  background: transparent;
+  border-color: #9fbba7;
+}
+
+.cp-lp-section--dark
+.cp-lp-heading
+.cp-lp-link-button:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* =====================================
+   CAROUSEL
+===================================== */
+
+.cp-lp-carousel {
+  --cp-per-view: 3;
+  --lp-gap: 22px;
+
+  min-width: 0;
+}
+
+.cp-lp-carousel--gallery {
+  --cp-per-view: 4;
+}
+
+.cp-lp-track {
+  position: relative;
+
+  display: grid;
+  grid-auto-flow: column;
+
+  grid-auto-columns: calc(
+    (100% - (var(--cp-per-view) - 1)
+    * var(--lp-gap)) / var(--cp-per-view)
+  );
+
+  gap: var(--lp-gap);
+
+  padding: 4px 0 8px;
+
+  overflow-x: auto;
+
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+}
+
+.cp-lp-track::-webkit-scrollbar {
+  display: none;
+}
+
+.cp-lp-slide {
+  display: flex;
+
+  min-width: 0;
+
+  scroll-snap-align: start;
+}
+
+/* =====================================
+   CARD THIẾT BỊ
+===================================== */
+
+.cp-lp-card {
+  display: flex;
+  flex-direction: column;
+
+  width: 100%;
+  min-width: 0;
+
+  margin: 0;
+
+  color: var(--lp-ink);
+  background: #ffffff;
+
+  border: 1px solid var(--lp-line);
+  border-radius: 12px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 5px 20px rgba(16, 57, 45, 0.05);
+}
+
+.cp-lp-card-image,
+.cp-lp-gallery-image {
+  position: relative;
+
+  display: block;
+
+  width: 100%;
+  aspect-ratio: 4 / 3;
+
+  padding: 0;
+
+  border: 0;
+
+  background: #e5eee7;
+
+  overflow: hidden;
+}
+
+.cp-lp-card img,
+.cp-lp-step-image img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition: transform 0.3s ease;
+}
+
+.cp-lp-card-image:hover img,
+.cp-lp-gallery-image:hover img {
+  transform: scale(1.04);
+}
+
+.cp-lp-image-placeholder {
+  display: grid;
+  place-items: center;
+
+  width: 100%;
+  height: 100%;
+  min-height: 100px;
+
+  color: #557f66;
+  background: #e5eee7;
+}
+
+.cp-lp-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+
+  gap: 10px;
+
+  padding: clamp(15px, 2vw, 22px);
+}
+
+.cp-lp-card h3 {
+  margin: 0;
+
+  color: var(--lp-ink);
+
+  font-size: clamp(18px, 1.65vw, 23px);
+  line-height: 1.35;
+
+  overflow-wrap: anywhere;
+}
+
+.cp-lp-card h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cp-lp-card h3 a:hover,
+.cp-lp-detail-link:hover {
+  color: #267c50;
+}
+
+.cp-lp-card p,
+.cp-lp-step p {
+  margin: 0;
+
+  color: var(--lp-muted);
+
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+.cp-lp-equipment-card .cp-lp-card-body p {
+  display: -webkit-box;
+
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp:3;
+
+  overflow: hidden;
+}
+
+.cp-lp-category {
+  color: #327553;
+
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.cp-lp-reference {
+  display: inline-block;
+
+  padding: 4px 8px;
+
+  color: #675321;
+  background: #f5efdc;
+
+  border-radius: 5px;
+
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.cp-lp-card small {
+  color: var(--lp-muted);
+}
+
+.cp-lp-detail-link {
+  display: inline-flex;
+  align-items: center;
+
+  gap: 8px;
+
+  margin-top: auto;
+  padding-top: 7px;
+
+  color: var(--lp-green);
+
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* =====================================
+   CAROUSEL CONTROLS
+===================================== */
+
+.cp-lp-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.cp-lp-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+}
+
+.cp-lp-nav > button,
+.cp-lp-lightbox button {
+  display: grid;
+  place-items: center;
+
+  width: 44px;
+  height: 44px;
+
+  padding: 0;
+
+  color: var(--lp-green, #15513b);
+  background: #ffffff;
+
+  border: 1px solid
+    var(--lp-line, #dce6de);
+
+  border-radius: 50%;
+
+  cursor: pointer;
+  flex: none;
+}
+
+.cp-lp-nav > button:hover {
+  background: #e4eee8;
+}
+
+.cp-lp-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+
+  gap: 2px;
+
+  max-width: 240px;
+}
+
+.cp-lp-dots button {
+  display: grid;
+  place-items: center;
+
+  width: 25px;
+  height: 29px;
+
+  padding: 0;
+
+  border: 0;
+  background: transparent;
+
+  cursor: pointer;
+}
+
+.cp-lp-dots button::after {
+  content: "";
+
+  width: 8px;
+  height: 8px;
+
+  background: #b4c7ba;
+  border-radius: 10px;
+
+  transition: width 0.2s ease;
+}
+
+.cp-lp-dots .is-current::after {
+  width: 23px;
+  background: #15513b;
+}
+
+.cp-lp-section--dark
+.cp-lp-dots
+.is-current::after {
+  background: #ffffff;
+}
+
+.cp-lp-auto {
+  display: flex;
+  align-items: center;
+
+  gap: 6px;
+
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.cp-lp-auto input {
+  accent-color: #327553;
+}
+
+.cp-lp-page-count {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+/* =====================================
+   LOADING / EMPTY / ERROR
+===================================== */
+
+.cp-lp-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  min-height: 130px;
+
+  padding: 30px 18px;
+
+  border: 1px dashed var(--lp-line);
+  border-radius: 10px;
+
+  color: inherit;
+  text-align: center;
+}
+
+.cp-lp-state p {
+  margin: 0;
+}
+
+/* =====================================
+   QUY TRÌNH
+===================================== */
+
+.cp-lp-steps {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 18px;
+
+  padding: 0;
+  margin: 0;
+
+  list-style: none;
+}
+
+.cp-lp-step {
+  display: flex;
+  flex-direction: column;
+
+  gap: 12px;
+
+  padding: 22px;
+
+  background: #ffffff;
+
+  border: 1px solid var(--lp-line);
+  border-radius: 12px;
+
+  box-shadow:
+    0 4px 20px rgba(16, 57, 45, 0.04);
+
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.cp-lp-step:hover {
+  transform: translateY(-3px);
+  border-color: #83ac93;
+}
+
+.cp-lp-step-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cp-lp-step-icon {
+  display: grid;
+  place-items: center;
+
+  width: 50px;
+  height: 50px;
+
+  color: var(--lp-green);
+  background: #e5f0e7;
+
+  border-radius: 11px;
+}
+
+.cp-lp-step-number {
+  color: #6b8c77;
+
+  font-size: 30px;
+  font-weight: 650;
+}
+
+.cp-lp-step h3 {
+  margin: 0;
+
+  color: inherit;
+
+  font-size: 20px;
+  line-height: 1.35;
+
+  overflow-wrap: anywhere;
+}
+
+.cp-lp-step .cp-lp-reference {
+  align-self: flex-start;
+}
+
+.cp-lp-step-image {
+  aspect-ratio: 4 / 3;
+
+  margin-top: auto;
+
+  border-radius: 7px;
+
+  overflow: hidden;
+}
+
+/* =====================================
+   GALLERY
+===================================== */
+
+.cp-lp-gallery-image {
+  cursor: zoom-in;
+}
+
+.cp-lp-zoom {
+  position: absolute;
+
+  right: 10px;
+  bottom: 10px;
+
+  display: grid;
+  place-items: center;
+
+  width: 34px;
+  height: 34px;
+
+  color: #ffffff;
+  background: #10392dcc;
+
+  border-radius: 50%;
+}
+
+.cp-lp-gallery-card figcaption {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  gap: 7px;
+
+  padding: 14px 16px;
+}
+
+.cp-lp-gallery-card h3 {
+  font-size: 17px;
+}
+
+/* =====================================
+   IMAGE LIGHTBOX
+===================================== */
+
+.cp-lp-lightbox {
+  width: min(94vw, 1000px);
+
+  max-width: none;
+  max-height: 93dvh;
+
+  padding: 0;
+
+  background: #ffffff;
+  color: #173a2e;
+
+  border: 0;
+  border-radius: 12px;
+
+  overflow: auto;
+}
+
+.cp-lp-lightbox::backdrop {
+  background: #081b15d9;
+}
+
+.cp-lp-lightbox-body {
+  display: flex;
+  flex-direction: column;
+
+  gap: 12px;
+  padding: 14px;
+}
+
+.cp-lp-lightbox-top,
+.cp-lp-lightbox-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cp-lp-lightbox-top p,
+.cp-lp-lightbox-caption h3,
+.cp-lp-lightbox-caption p {
+  margin: 0;
+}
+
+.cp-lp-lightbox-image {
+  height: min(57dvh, 620px);
+
+  background: #edf2ee;
+
+  border-radius: 8px;
+
+  overflow: hidden;
+}
+
+.cp-lp-lightbox-image img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+}
+
+.cp-lp-lightbox-caption {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  gap: 7px;
+}
+
+.cp-lp-lightbox-nav {
+  justify-content: center;
+  gap: 18px;
+}
+
+/* =====================================
+   TRANG DANH SÁCH THIẾT BỊ
+===================================== */
+
+.cp-lp-back {
+  display: inline-flex;
+  align-items: center;
+
+  gap: 7px;
+
+  margin-bottom: 20px;
+
+  color: var(--lp-green);
+
+  text-decoration: none;
+}
+
+.cp-lp-filter {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 14px;
+
+  margin-bottom: 24px;
+}
+
+.cp-lp-search {
+  display: flex;
+  align-items: center;
+  flex: 1;
+
+  gap: 8px;
+
+  min-width: 200px;
+
+  padding: 0 12px;
+
+  border: 1px solid #bfcfc4;
+  border-radius: 8px;
+}
+
+.cp-lp-search input {
+  flex: 1;
+
+  min-width: 0;
+
+  padding: 12px 0;
+
+  color: inherit;
+  background: transparent;
+
+  border: 0;
+
+  font: inherit;
+}
+
+.cp-lp-filter select {
+  padding: 12px;
+
+  color: inherit;
+  background: #ffffff;
+
+  border: 1px solid #bfcfc4;
+  border-radius: 8px;
+
+  font: inherit;
+}
+
+.cp-lp-filter > span {
+  color: var(--lp-muted);
+  font-size: 14px;
+}
+
+.cp-lp-equipment-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 24px;
+}
+
+/* =====================================
+   TRANG CHI TIẾT THIẾT BỊ
+===================================== */
+
+.cp-lp-detail {
+  display: grid;
+  align-items: center;
+
+  grid-template-columns:
+    minmax(0, 1fr) minmax(0, 1fr);
+
+  gap: clamp(24px, 5vw, 60px);
+
+  margin-bottom: 30px;
+}
+
+.cp-lp-detail-image {
+  aspect-ratio: 4 / 3;
+
+  background: #edf2ee;
+
+  border-radius: 12px;
+
+  overflow: hidden;
+}
+
+.cp-lp-detail-image img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+}
+
+.cp-lp-detail p,
+.cp-lp-detail-panel p {
+  color: var(--lp-muted);
+  line-height: 1.75;
+}
+
+.cp-lp-detail .cp-lp-reference {
+  margin-top: 14px;
+}
+
+.cp-lp-detail-panel {
+  margin-top: 20px;
+  padding: 24px;
+
+  border: 1px solid var(--lp-line);
+  border-radius: 12px;
+}
+
+.cp-lp-detail-panel h2 {
+  margin: 0 0 14px;
+  font-size: 25px;
+}
+
+.cp-lp-description {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.cp-lp-specs {
+  margin: 0;
+}
+
+.cp-lp-specs > div {
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  gap: 14px;
+
+  padding: 13px 10px;
+
+  border-bottom:
+    1px solid var(--lp-line);
+
+  overflow-wrap: anywhere;
+}
+
+.cp-lp-specs > div:nth-child(odd) {
+  background: #f4f7f4;
+}
+
+.cp-lp-specs dt {
+  font-weight: 600;
+}
+
+.cp-lp-specs dd {
+  margin: 0;
+}
+
+/* =====================================
+   ACCESSIBILITY
+===================================== */
+
+.cp-lp-section :focus-visible,
+.cp-lp-lightbox :focus-visible {
+  outline: 2px solid #38895e;
+  outline-offset: 3px;
+}
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 1023px) {
+
+  .cp-lp-carousel,
+  .cp-lp-carousel--gallery {
+    --cp-per-view: 2;
+    --lp-gap: 16px;
+  }
+
+  .cp-lp-steps,
+  .cp-lp-equipment-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 639px) {
+
+
+  .cp-lp-heading {
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 16px;
+    margin-bottom: 22px;
+  }
+
+  .cp-lp-carousel,
+  .cp-lp-carousel--gallery {
+    --cp-per-view: 1;
+  }
+
+  .cp-lp-steps,
+  .cp-lp-equipment-grid,
+  .cp-lp-detail {
+    grid-template-columns:
+      minmax(0, 1fr);
+  }
+
+  /* Timeline quy trình trên Mobile */
+
+  .cp-lp-steps {
+    border-left: 2px solid #d7e7da;
+
+    padding-left: 14px;
+    gap: 15px;
+  }
+
+  .cp-lp-step {
+    position: relative;
+  }
+
+  .cp-lp-step::before {
+    content: "";
+
+    position: absolute;
+
+    left: -22px;
+    top: 36px;
+
+    width: 12px;
+    height: 12px;
+
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+
+    background: #327553;
+  }
+
+  .cp-lp-detail-panel {
+    padding: 16px;
+  }
+
+  .cp-lp-nav {
+    gap: 8px;
+  }
+
+  .cp-lp-dots {
+    max-width: 190px;
+  }
+
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .cp-lp-section *,
+  .cp-lp-section *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .cp-lp-step:hover,
+  .cp-lp-card-image:hover img,
+  .cp-lp-gallery-image:hover img {
+    transform: none;
+  }
+
+}
+
+
+/* =====================================
+   LANDING PAGE - PREMIUM UI UPGRADE
+===================================== */
+
+.cp-lp-section {
+  --lp-green: #15513b;
+  --lp-ink: #173a2e;
+  --lp-muted: #536b5f;
+  --lp-line: #dce6de;
+
+  padding: 80px 0;
+  
+  color: var(--lp-ink);
+}
+
+.cp-lp-section * {
+  box-sizing: border-box;
+}
+
+/* =====================================
+   SECTION BACKGROUND
+===================================== */
+
+.cp-lp-section--dark {
+  background: linear-gradient(
+    120deg,
+    #10382c,
+    #1c503b
+  );
+  color: #ffffff;
+}
+
+.cp-lp-section--soft {
+  background: #f0f4ef;
+}
+
+.cp-lp-process {
+  background: #ffffff;
+}
+
+/* =====================================
+   TIÊU ĐỀ SECTION
+===================================== */
+
+.cp-lp-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 24px;
+  margin-bottom: 36px;
+}
+
+.cp-lp-eyebrow {
+  display: block;
+  margin-bottom: 12px;
+
+  color: #218653;
+
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.cp-lp-section--dark .cp-lp-eyebrow {
+  color: #c4e19d;
+}
+
+.cp-lp-heading h1,
+.cp-lp-heading h2 {
+  margin: 0;
+
+  color: inherit;
+
+  font-size: clamp(29px, 3.5vw, 44px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* =====================================
+   NÚT XEM TẤT CẢ
+===================================== */
+
+.cp-lp-link-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+  gap: 10px;
+
+  min-height: 48px;
+
+  padding: 13px 22px;
+
+  border: 1px solid #15513b;
+  border-radius: 8px;
+
+  background: #15513b;
+  color: #ffffff;
+
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+
+  cursor: pointer;
+}
+
+.cp-lp-section--dark .cp-lp-link-button {
+  background: transparent;
+  border-color: #a4bba9;
+  color: #ffffff;
+}
+
+.cp-lp-link-button:hover {
+  background: #287451;
+  color: #ffffff;
+}
+
+/* =====================================
+   CAROUSEL THIẾT BỊ
+===================================== */
+
+.cp-lp-carousel {
+  --cp-per-view: 3;
+
+  width: 100%;
+  min-width: 0;
+}
+
+.cp-lp-track {
+  position: relative;
+
+  display: grid;
+
+  grid-auto-flow: column;
+
+  grid-auto-columns:
+    calc((100% - 48px) / 3);
+
+  gap: 24px;
+
+  padding: 6px 0 12px;
+
+  overflow-x: auto;
+
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.cp-lp-track::-webkit-scrollbar {
+  display: none;
+}
+
+.cp-lp-slide {
+  display: flex;
+
+  min-width: 0;
+
+  scroll-snap-align: start;
+}
+
+/* Khi mới có một thiết bị */
+
+.cp-lp-track:has(> .cp-lp-slide:only-child) {
+  grid-auto-columns: min(100%, 440px);
+  justify-content: center;
+}
+
+/* =====================================
+   EQUIPMENT CARD
+===================================== */
+
+.cp-lp-card {
+  display: flex;
+  flex-direction: column;
+
+  width: 100%;
+  min-width: 0;
+
+  margin: 0;
+
+  background: #ffffff;
+  color: #173a2e;
+
+  border: 1px solid #e0e8e2;
+  border-radius: 12px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 6px 24px rgba(12, 42, 31, 0.08);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.cp-lp-card:hover {
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 12px 30px rgba(12, 42, 31, 0.14);
+}
+
+.cp-lp-card-image {
+  display: block;
+
+  width: 100%;
+
+  aspect-ratio: 4 / 3;
+
+  background: #f4f6f4;
+
+  overflow: hidden;
+}
+
+/* Ảnh thiết bị không được phóng toàn màn hình */
+
+.cp-lp-card-image img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  padding: 12px;
+
+  object-fit: contain;
+
+  transition: transform 0.35s ease;
+}
+
+.cp-lp-card-image:hover img {
+  transform: scale(1.05);
+}
+
+.cp-lp-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+
+  align-items: flex-start;
+
+  gap: 12px;
+
+  padding: 22px;
+}
+
+.cp-lp-category {
+  color: #218653;
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+
+  text-transform: uppercase;
+}
+
+.cp-lp-card h3 {
+  margin: 0;
+
+  color: #15513b;
+
+  font-size: 22px;
+  line-height: 1.35;
+  font-weight: 700;
+}
+
+.cp-lp-card h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cp-lp-card p {
+  margin: 0;
+
+  color: #64748b;
+
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.cp-lp-card small {
+  color: #64748b;
+
+  font-size: 13px;
+}
+
+.cp-lp-detail-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  width: 100%;
+
+  margin-top: auto;
+  padding-top: 16px;
+
+  border-top: 1px solid #e2e8e4;
+
+  color: #15513b;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  text-decoration: none;
+}
+
+/* =====================================
+   MŨI TÊN VÀ DẤU CHẤM
+===================================== */
+
+.cp-lp-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 12px;
+
+  margin-top: 28px;
+}
+
+.cp-lp-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 16px;
+}
+
+.cp-lp-nav > button {
+  display: grid;
+  place-items: center;
+
+  width: 44px;
+  height: 44px;
+
+  padding: 0;
+
+  color: #15513b;
+  background: #ffffff;
+
+  border: 1px solid #dce6de;
+  border-radius: 50%;
+
+  cursor: pointer;
+}
+
+.cp-lp-nav > button:hover {
+  background: #e0eee5;
+}
+
+.cp-lp-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+
+  gap: 4px;
+}
+
+.cp-lp-dots button {
+  display: grid;
+  place-items: center;
+
+  width: 26px;
+  height: 32px;
+
+  padding: 0;
+
+  background: transparent;
+  border: 0;
+
+  cursor: pointer;
+}
+
+.cp-lp-dots button::after {
+  content: "";
+
+  width: 8px;
+  height: 8px;
+
+  background: #b2c6b8;
+
+  border-radius: 20px;
+}
+
+.cp-lp-dots .is-current::after {
+  width: 24px;
+  background: #15513b;
+}
+
+.cp-lp-section--dark
+.cp-lp-dots
+.is-current::after {
+  background: #ffffff;
+}
+
+.cp-lp-auto {
+  display: flex;
+  align-items: center;
+
+  gap: 6px;
+
+  font-size: 12px;
+}
+
+.cp-lp-page-count {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+/* =====================================
+   QUY TRÌNH DỊCH VỤ
+===================================== */
+
+.cp-lp-steps {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 20px;
+
+  padding: 0;
+  margin: 0;
+
+  list-style: none;
+}
+
+.cp-lp-step {
+  display: flex;
+  flex-direction: column;
+
+  gap: 12px;
+
+  padding: 26px;
+
+  background: #ffffff;
+
+  border: 1px solid #dce6de;
+  border-radius: 12px;
+
+  box-shadow:
+    0 5px 20px rgba(18, 60, 45, 0.05);
+
+  transition: transform 0.25s ease;
+}
+
+.cp-lp-step:hover {
+  transform: translateY(-4px);
+}
+
+.cp-lp-step-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cp-lp-step-icon {
+  display: grid;
+  place-items: center;
+
+  width: 56px;
+  height: 56px;
+
+  color: #15513b;
+  background: #e5f0e7;
+
+  border-radius: 12px;
+}
+
+.cp-lp-step-number {
+  color: #7c9b87;
+
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.cp-lp-step h3 {
+  margin: 0;
+
+  color: #15513b;
+
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.cp-lp-step p {
+  margin: 0;
+
+  color: #64748b;
+
+  line-height: 1.7;
+}
+
+.cp-lp-step-image {
+  aspect-ratio: 4 / 3;
+
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.cp-lp-step-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* =====================================
+   GALLERY CAROUSEL
+===================================== */
+
+.cp-lp-carousel--gallery {
+  --cp-per-view: 4;
+}
+
+.cp-lp-carousel--gallery .cp-lp-track {
+  grid-auto-columns:
+    calc((100% - 72px) / 4);
+}
+
+.cp-lp-gallery-image {
+  position: relative;
+
+  display: block;
+
+  width: 100%;
+  aspect-ratio: 4 / 3;
+
+  padding: 0;
+
+  border: 0;
+
+  background: #e5eee7;
+
+  overflow: hidden;
+  cursor: zoom-in;
+}
+
+.cp-lp-gallery-image img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition: transform 0.4s ease;
+}
+
+.cp-lp-gallery-image:hover img {
+  transform: scale(1.06);
+}
+
+.cp-lp-gallery-card figcaption {
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+
+  padding: 16px;
+}
+
+.cp-lp-gallery-card h3 {
+  margin: 0;
+
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.cp-lp-zoom {
+  position: absolute;
+
+  right: 12px;
+  bottom: 12px;
+
+  display: grid;
+  place-items: center;
+
+  width: 36px;
+  height: 36px;
+
+  color: #ffffff;
+  background: rgba(16, 57, 45, 0.85);
+
+  border-radius: 50%;
+}
+
+/* =====================================
+   EMPTY STATE
+===================================== */
+
+.cp-lp-state {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  gap: 12px;
+
+  min-height: 160px;
+  padding: 32px;
+
+  text-align: center;
+
+  border: 1px dashed #c5d4c9;
+  border-radius: 12px;
+}
+
+.cp-lp-reference {
+  display: inline-block;
+
+  padding: 4px 8px;
+
+  background: #f5efdc;
+  color: #675321;
+
+  border-radius: 5px;
+
+  font-size: 12px;
+}
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 1023px) {
+
+  .cp-lp-section {
+    padding: 60px 0;
+  }
+
+  .cp-lp-carousel,
+  .cp-lp-carousel--gallery {
+    --cp-per-view: 2;
+  }
+
+  .cp-lp-track,
+  .cp-lp-carousel--gallery .cp-lp-track {
+    grid-auto-columns:
+      calc((100% - 18px) / 2);
+
+    gap: 18px;
+  }
+
+  .cp-lp-steps {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 639px) {
+
+  .cp-lp-section {
+    padding: 44px 0;
+    
+  }
+
+  .cp-lp-heading {
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 18px;
+
+    margin-bottom: 24px;
+  }
+
+  .cp-lp-heading h2 {
+    font-size: 30px;
+  }
+
+  .cp-lp-carousel,
+  .cp-lp-carousel--gallery {
+    --cp-per-view: 1;
+  }
+
+  .cp-lp-track,
+  .cp-lp-carousel--gallery .cp-lp-track {
+    grid-auto-columns: 100%;
+    gap: 16px;
+  }
+
+  .cp-lp-card-body {
+    padding: 18px;
+  }
+
+  .cp-lp-card h3 {
+    font-size: 20px;
+  }
+
+  .cp-lp-steps {
+    grid-template-columns:
+      minmax(0, 1fr);
+
+    border-left: 2px solid #d7e7da;
+
+    padding-left: 14px;
+  }
+
+  .cp-lp-step {
+    position: relative;
+    padding: 20px;
+  }
+
+  .cp-lp-step::before {
+    content: "";
+
+    position: absolute;
+
+    left: -22px;
+    top: 36px;
+
+    width: 12px;
+    height: 12px;
+
+    background: #218653;
+
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+  }
+
+}
+
+/* =====================================
+   ACCESSIBILITY
+===================================== */
+
+.cp-lp-section :focus-visible {
+  outline: 2px solid #38895e;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .cp-lp-section *,
+  .cp-lp-section *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .cp-lp-card:hover,
+  .cp-lp-step:hover,
+  .cp-lp-card-image:hover img,
+  .cp-lp-gallery-image:hover img {
+    transform: none;
+  }
+
+}
